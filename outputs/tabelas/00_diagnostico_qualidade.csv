@@ -1,0 +1,13 @@
+﻿categoria,indicador,valor,percentual,observacao
+Volumetria,Total de bytes descompactados (6 CSVs),859694413,,Soma de bytes dos arquivos jan a jun/2024 no ZIP oficial
+Volumetria,Total de linhas no Brasil,2727557,100.0,Registros lidos nos 6 CSVs nacionais
+Volumetria,Total de linhas em Salvador (IBGE == 292740),51775,1.8982188089928094,16 colunas de origem
+Integridade,Linhas duplicadas exatas,0,0.0,Verificação completa em todas as colunas
+Consistência numérica,Registros com VALOR == 0,3,0.005794302269435055,Procedimentos aprovados com valor zerado na tabela SUS
+Consistência numérica,Registros com VALOR < 0,0,0.0,Checagem de valores financeiros negativos
+Consistência numérica,Registros com QUANTIDADE <= 0,0,0.0,Checagem de denominador para valor_medio_aih
+Outliers,Registros de VALOR acima de Q3 + 1.5*IQR,5897,11.389666827619507,"Limite superior IQR = R$ 9,854.75; máximo = R$ 1,139,521.39"
+Valores nulos,Nulos em CNPJ,10889,21.03138580395944,Registros mantidos: CNES identifica o estabelecimento
+Codificação,COMPLEXIDADE_PROCEDIMENTO = 02 - M dia Complexidade,34552,66.73491067117334,Padronizado pelos dois primeiros dígitos no tratamento
+Codificação,COMPLEXIDADE_PROCEDIMENTO = 03 - Alta Complexidade,10663,20.594881699662,Padronizado pelos dois primeiros dígitos no tratamento
+Codificação,COMPLEXIDADE_PROCEDIMENTO = 02 - Média Complexidade,6560,12.670207629164654,Padronizado pelos dois primeiros dígitos no tratamento

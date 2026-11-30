@@ -1,0 +1,18 @@
+# Dados brutos e tratados
+*.zip
+data/*.csv
+data/*.parquet
+
+# Jupyter e Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+
+# Arquivos temporários de sistema e editores
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.swo
+*~

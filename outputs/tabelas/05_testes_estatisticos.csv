@@ -1,0 +1,5 @@
+﻿teste,variavel,grupos_comparados,n_total,estatistica,gl,p_valor,alpha,decisao,detalhes
+Kruskal-Wallis,valor_medio_aih,PRIVADO vs. PUBLICO vs. SEM FINS LUCRATIVOS,51775,686.8382529384003,2.0,7.16091295056737e-150,0.05,Rejeita H0 (diferença significativa),Comparação entre os grupos de natureza jurídica
+Mann-Whitney U,valor_medio_aih,Alta complexidade vs. Média complexidade,51775,379840836.5,,0.0,0.05,Rejeita H0 (diferença significativa),"n_alta=10,663; n_media=41,112"
+Mann-Whitney U,valor_medio_aih,Outros municípios vs. Salvador,51775,250841176.0,,9.035144027363747e-17,0.05,Rejeita H0 (diferença significativa),"n_outros=39,757; n_salvador=12,018"
+Qui-quadrado de independência,AIHs (QUANTIDADE),residencia (Salvador vs. Outros municípios) x complexidade,123270,2775.804859753328,1.0,0.0,0.05,Rejeita H0 (associação significativa),V de Cramér = 0.1501
