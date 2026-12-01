@@ -77,9 +77,18 @@ Principais limitações metodológicas do conjunto de dados:
 │   └── 02_analise_estatistica.ipynb
 └── outputs/
     ├── tabelas/
-    │   └── .gitkeep
+    │   ├── 00_diagnostico_qualidade.csv
+    │   ├── 01_resumo_natureza_juridica.csv
+    │   ├── 02_resumo_complexidade.csv
+    │   ├── 03_resumo_residencia.csv
+    │   ├── 04_top_estabelecimentos_pareto.csv
+    │   └── 05_testes_estatisticos.csv
     └── graficos/
-        └── .gitkeep
+        ├── 01_aihs_e_valor_mensal.png
+        ├── 02_distribuicao_normalizacao.png
+        ├── 03_comparativo_volume_valor.png
+        ├── 04_pareto_estabelecimentos.png
+        └── 05_boxplots_valor_medio.png
 ```
 
 ### Mapeamento de arquivos gerados por notebook
